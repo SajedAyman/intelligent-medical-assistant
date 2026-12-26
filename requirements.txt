@@ -1,0 +1,13 @@
+streamlit
+langgraph
+langchain
+langchain-groq
+langchain-google-genai
+python-dotenv
+pandas
+pillow
+pymupdf
+requests
+pydantic
+scikit-learn
+matplotlib
